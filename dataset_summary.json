@@ -1,0 +1,12 @@
+{
+    "total_records": 4954,
+    "diabetic_count": 2961,
+    "non_diabetic_count": 1993,
+    "average_age": 48.9628582963262,
+    "average_bmi": 29.405066612838112,
+    "average_glucose": 144.44509487283003,
+    "average_bp": 135.09890997174,
+    "average_cholesterol": 221.36092046830845,
+    "average_insulin": 157.79269277351636,
+    "average_hba1c": 7.986536132418249
+}

@@ -1,0 +1,58 @@
+{
+    "accuracy": 0.992936427850656,
+    "precision": 0.9982964224872232,
+    "recall": 0.9898648648648649,
+    "f1_score": 0.9940627650551315,
+    "confusion_matrix": {
+        "tn": 398,
+        "fp": 1,
+        "fn": 6,
+        "tp": 586
+    },
+    "feature_importances": [
+        {
+            "feature": "BMI",
+            "importance": 0.263857096491253
+        },
+        {
+            "feature": "Glucose",
+            "importance": 0.21081991443181744
+        },
+        {
+            "feature": "HbA1c",
+            "importance": 0.20020938159543525
+        },
+        {
+            "feature": "Age",
+            "importance": 0.17230580655939698
+        },
+        {
+            "feature": "Family_History",
+            "importance": 0.15280780092209723
+        },
+        {
+            "feature": "Gender",
+            "importance": 0.0
+        },
+        {
+            "feature": "Blood_Pressure",
+            "importance": 0.0
+        },
+        {
+            "feature": "Cholesterol",
+            "importance": 0.0
+        },
+        {
+            "feature": "Insulin",
+            "importance": 0.0
+        },
+        {
+            "feature": "Smoking_Status",
+            "importance": 0.0
+        },
+        {
+            "feature": "Physical_Activity",
+            "importance": 0.0
+        }
+    ]
+}
